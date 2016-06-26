@@ -7,3 +7,7 @@ Here we are, with an open-source project duplicating some of those features from
 ## Resources
 https://www.reddit.com/r/golang/comments/28so0e/go_networking_performance_vs_nginx/
 https://groups.google.com/forum/#!topic/golang-nuts/YIlpcoUPY_M
+
+## License
+2-clause BSD: https://en.wikipedia.org/wiki/BSD_licenses#2-clause
+Maintains the license structure of NGINX to enable companies to drop-in replace without going through legal with a different licensing structure.
